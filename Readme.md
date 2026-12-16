@@ -48,6 +48,6 @@ simulasyon.exe
 
 ## Hazırlayan
 
-- **Ad Soyad:** [Adınız Soyadınız]
-- **Öğrenci No:** [Öğrenci Numaranız]
+- **Ad Soyad:** Esmatullah yosufi
+- **Öğrenci No:** 25360859405
 - **Ders:** Algoritmalar ve Programlama (2026-2027 Güz)
